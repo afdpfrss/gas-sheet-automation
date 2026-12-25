@@ -1,0 +1,6 @@
+{
+  "name": "gas-sheet-automation",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": { "test": "node --test tests/*.test.js" }
+}
