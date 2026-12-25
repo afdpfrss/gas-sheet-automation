@@ -60,7 +60,7 @@ function buildSampleRows_(rows, month, seed) {
     const day = 1 + Math.floor(rnd() * days);
     const staff = CONFIG.STAFF[Math.floor(rnd() * CONFIG.STAFF.length)];
     const [product, price] = CONFIG.PRODUCTS[Math.floor(rnd() * CONFIG.PRODUCTS.length)];
-    const qty = 1 + Math.floor(rnd() * 20);
+    const qty = 1 + Math.floor(rnd() * 3); // 1〜3 個(1件あたりの金額を現実的な範囲に)
     out.push([new Date(y, m - 1, day), staff, product, qty, price, qty * price]);
   }
   out.sort((a, b) => a[0] - b[0]);
